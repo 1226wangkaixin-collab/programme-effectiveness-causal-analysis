@@ -1,0 +1,4 @@
+estimate,observations,coefficient,interval_low,interval_high,p_value,diagnostic,distribution,partial_r_squared
+adjusted_ols_hc3,4622,-0.0211,-0.073,0.031,0.426,,,
+robust_iv_2sls,4622,-4.2282,-109.07,100.62,0.9370,,,
+robust_first_stage,4622,,,,0.931662,0.007354,chi2(1),0.000002

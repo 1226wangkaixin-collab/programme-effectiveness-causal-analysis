@@ -1,0 +1,4 @@
+numpy>=1.26,<2
+pandas>=2,<3
+statsmodels>=0.14,<0.15
+linearmodels>=6,<8

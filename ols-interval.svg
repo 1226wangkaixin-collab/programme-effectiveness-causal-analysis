@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="230" viewBox="0 0 780 230" role="img" aria-labelledby="title">
+<title id="title">Media training and electoral outcomes</title>
+<rect width="780" height="230" rx="16" fill="#faf7ff"/>
+<g font-family="system-ui,sans-serif" fill="#241b38">
+<text x="26" y="39" font-size="24" font-weight="700">Media training and electoral outcomes</text>
+<text x="26" y="65" font-size="14" fill="#504561">Adjusted OLS · 4,622 observations · HC3 95% interval</text>
+<line x1="459.375" y1="96" x2="459.375" y2="158" stroke="#9e8caf" stroke-dasharray="4 4"/>
+<line x1="197.03125000000003" y1="125" x2="570.78125" y2="125" stroke="#63449a" stroke-width="5"/>
+<circle cx="383.546875" cy="125" r="7" fill="#42226e"/>
+<text x="100" y="178" font-size="14">−0.073 to 0.031 · point −0.0211 · p = 0.426</text>
+<text x="100" y="204" font-size="13">Adjusted association with log votes; interval includes zero.</text>
+</g></svg>
